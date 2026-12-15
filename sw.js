@@ -6,7 +6,7 @@ const SHELL = [
   './js/app.js',
   './js/firebase-config.js',
   './manifest.webmanifest',
-  './logo.svg'
+  '.assets/logo.svg'
 ];
 
 self.addEventListener('install', event => {
