@@ -2,7 +2,7 @@ import {
   auth, db, googleProvider, RecaptchaVerifier, signInWithPhoneNumber, signInWithPopup,
   onAuthStateChanged, signOut, collection, doc, getDoc, setDoc, addDoc, updateDoc, deleteDoc,
   query, where, onSnapshot, increment, Timestamp, serverTimestamp
-} from './firebase-config.js';
+} from 'firebase-config.js';
 
 const DAY = 86400000;
 const TOWNS = ['Thiruvananthapuram','Kollam','Alappuzha','Kottayam','Kochi','Thrissur','Palakkad','Malappuram','Kozhikode','Kannur'];
